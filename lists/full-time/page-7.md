@@ -6,7 +6,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| USA Clinics Group | Medical Assistant | Minneapolis, MN, US | onsite | 2026-11-24 | [Apply](<https://apply.workable.com/j/376BBAA828>) |
 | PARS Therapy | Home Health Physical Therapist Assistant &#40;Fulltime&#41;-Missouri City, TX | Missouri City, TX, US | onsite | 2026-11-24 | [Apply](<https://apply.workable.com/j/0A0A5448CD>) |
 | PARS Therapy | Home Health Physical Therapist &#40;PRN&#41;-Fulltime-Central | El Paso, TX, US | onsite | 2026-11-24 | [Apply](<https://apply.workable.com/j/000DDAF197>) |
 | H2 Health | Physical Therapist | Spring Hill, FL, US | onsite | 2026-11-24 | [Apply](<https://apply.workable.com/j/9EE31F6748>) |

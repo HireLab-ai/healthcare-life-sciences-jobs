@@ -6,7 +6,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| AllCare&#46;ai | Travel Psychiatric Mental Health Nurse Practitioner &#40;PMHNP-BC&#41; | Los Angeles, CA, US | onsite | 2026-12-03 | [Apply](<https://apply.workable.com/j/A74AFC9A8F>) |
 | AllCare&#46;ai | Psychiatric Mental Health Nurse Practitioner &#40;PMHNP-BC&#41; | Eureka, CA, US | onsite | 2026-12-03 | [Apply](<https://apply.workable.com/j/613CEFB36D>) |
 | AllCare&#46;ai | Psychiatric Mental Health Nurse Practitioner &#40;PMHNP-BC&#41; | Oakland, CA, US; San Francisco, CA, US; San Jose, CA, US | onsite | 2026-12-03 | [Apply](<https://apply.workable.com/j/9148E08FE1>) |
 | AllCare&#46;ai | Psychiatric Mental Health Nurse Practitioner &#40;PMHNP-BC&#41; | Stockton, CA, US | onsite | 2026-12-03 | [Apply](<https://apply.workable.com/j/53C561B69C>) |
@@ -206,3 +205,4 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Genesis Orthopedics &amp; Sports Medicine | Clinic Manager - Physical Therapist--Schaumberg | Schaumburg, IL, US | onsite | 2026-12-01 | [Apply](<https://apply.workable.com/j/A3E15C6302>) |
 | Ascendis Pharma | Associate Medical Director, Clinical Development - Job ID: 1914 | Remote, US | remote | 2026-12-01 | [Apply](<https://apply.workable.com/j/DF09434CF7>) |
 | PARS Therapy | Home Health Physical Therapist &#40;Full Time &amp; PRN&#41;-Central Houston, TX | Houston, TX, US | onsite | 2026-12-01 | [Apply](<https://apply.workable.com/j/103A7999CF>) |
+| PARS Therapy | Home Health Physical Therapist Assistant - Denton-&#40;Fulltime&#41; | Denton, TX, US | onsite | 2026-12-01 | [Apply](<https://apply.workable.com/j/41057C5497>) |

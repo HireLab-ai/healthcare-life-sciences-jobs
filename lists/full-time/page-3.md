@@ -6,7 +6,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| Greenlife Healthcare Staffing | Psychiatric Nurse Practitioner | Brooklyn, NY, US | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/7DA312254E>) |
 | Rentokil Initial | Field Biologist &#40;Pest Control&#41; - Kuching | Kuching, Sarawak, MY | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/34BA8AB13F>) |
 | The Goodkind Co | QC Lab Technician - Monday Through Friday From 6:30 AM - 2:30 PM | Round Rock, TX, US | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/33D2AEB74D>) |
 | Vista del Mar Hospital | Inpatient Psych Registered Nurse - NOC SHIFT 7P- 7:30A | Ventura, CA, US | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/B8EDF78C12>) |
@@ -206,3 +205,4 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | H2 Health | Outpatient Occupational Therapist | Roanoke, VA, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/67004A9B24>) |
 | Radias Health | Youth ACT Registered Nurse | Saint Paul, MN, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/3179236BBB>) |
 | Radias Health | Registered Nurse | Anoka, MN, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/15F09B39C7>) |
+| AdvisaCare | Home Health Registered Nurse Clinical Manager | Troy, MI, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/51062A6DAB>) |

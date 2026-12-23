@@ -56,7 +56,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Greenlife Healthcare Staffing | Registered Dietitian - Nursing Home Surveyor/Complaint Investigator | Syracuse, NY, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/F9CAE136B9>) |
 | Health 7 Careers | Consultant / Specialist Critical Care Medicine Physician - ICU Leadership | Dubai, AE | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/5B1DA4B37A>) |
 | Astra ProMed | Consultant Interventional Radiologist | Abu Dhabi, AE | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/2C8EDD3B1C>) |
-| Weekday AI | Process Specialist Clinical Review Utilization Management | Bengaluru, KA, IN; Chennai, TN, IN; Hyderabad, TS, IN; Kochi, KL, IN; Mangaluru, KA, IN; Mysuru, KA, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/2FE492982B>) |
 | New Solutions | Physical Therapist Assistant | San Mateo, CA, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/787E242657>) |
 | New Solutions | Clinical Social Worker | Miles City, MT, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/CB5D378701>) |
 | New Solutions | Physical Therapist | Alexandria, VA, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/D692BEAB08>) |
@@ -206,3 +205,4 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | HealthOp Solutions | Physical Therapist | Chandler, AZ, US | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/EDB315C77C>) |
 | MPF Federal | Hybrid - Clinical Research Nurse | San Diego, CA, US | hybrid | 2026-12-18 | [Apply](<https://apply.workable.com/j/68EA9DE37D>) |
 | Serenity Mental Health Centers | Psychiatric Nurse Practitioner &#40;PMHNP&#41; Full Time | Alexandria, VA, US | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/7F2FAFC294>) |
+| Serenity Mental Health Centers | Psychiatric Nurse Practitioner &#40;PMHNP&#41; Full Time | Fairfax, VA, US | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/1475226FC3>) |

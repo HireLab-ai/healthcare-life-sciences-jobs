@@ -6,7 +6,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| PARS Therapy | Home Health Physical Therapist Assistant - Denton-&#40;Fulltime&#41; | Denton, TX, US | onsite | 2026-12-01 | [Apply](<https://apply.workable.com/j/41057C5497>) |
 | Flourish Research | Clinical Research Coordinator | Bowie, MD, US | onsite | 2026-12-01 | [Apply](<https://apply.workable.com/j/18F5049525>) |
 | Home Care Providers of Texas | Home Health Licensed Vocational Nurse &#40;LVN&#41; - South Austin | South Austin, TX, US | onsite | 2026-12-01 | [Apply](<https://apply.workable.com/j/9D4BC20D0E>) |
 | Unicity Care Management | Field Nurse Care Manager &#40;RN&#41; - Full Time | Pompano Beach, FL, US | onsite | 2026-12-01 | [Apply](<https://apply.workable.com/j/6FA6CCB21F>) |
@@ -206,3 +205,4 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Pathfinder Home Health | Home Health Registered Nurse &#40;RN&#41; - Conroe with SIGN ON BONUS | Conroe, TX, US; Montgomery, TX, US; Willis, TX, US | onsite | 2026-11-24 | [Apply](<https://apply.workable.com/j/EC6AE2EBCE>) |
 | Calvary Hospital | Hospice Nurse Liaison &#40;Multiple Positions Available&#41; | Bronx, NY, US | onsite | 2026-11-24 | [Apply](<https://apply.workable.com/j/083BF5234B>) |
 | Qualderm Partners | Medical Assistant - Okemos MI | Okemos, MI, US | onsite | 2026-11-24 | [Apply](<https://apply.workable.com/j/5844C947A9>) |
+| USA Clinics Group | Medical Assistant | Minneapolis, MN, US | onsite | 2026-11-24 | [Apply](<https://apply.workable.com/j/376BBAA828>) |

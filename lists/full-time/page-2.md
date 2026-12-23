@@ -6,7 +6,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| Serenity Mental Health Centers | Psychiatric Nurse Practitioner &#40;PMHNP&#41; Full Time | Fairfax, VA, US | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/1475226FC3>) |
 | Serenity Mental Health Centers | Psychiatric Nurse Practitioner &#40;PMHNP&#41; Full Time | Salt Lake City, UT, US | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/8D679E0A9D>) |
 | Serenity Mental Health Centers | Psychiatric Nurse Practitioner &#40;PMHNP&#41; Full Time | Lehi, UT, US | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/7B2EF9D071>) |
 | Serenity Mental Health Centers | Psychiatric Nurse Practitioner &#40;PMHNP&#41; Full Time | Holladay, UT, US | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/D992F0445C>) |
@@ -206,3 +205,4 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | PulseHire HR | Consultant Sports Medicine Physician - UAE | Abu Dhabi, AE | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/909FB5AD29>) |
 | Greenlife Healthcare Staffing | Physician Assistant | New York, NY, US | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/4F5F4A1298>) |
 | PulseHire HR | Consultant Anatomic &amp; Clinical Pathologist - UAE | Abu Dhabi, AE | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/DCAC2C7BF9>) |
+| Greenlife Healthcare Staffing | Psychiatric Nurse Practitioner | Brooklyn, NY, US | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/7DA312254E>) |

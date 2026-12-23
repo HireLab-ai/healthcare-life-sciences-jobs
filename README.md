@@ -4,7 +4,7 @@ Global internships and full-time roles at every seniority level, collected by Hi
 
 [Browse jobs on HireLab](https://hirelab.ai/jobs?utm_source=github&utm_medium=community&utm_campaign=public-job-repos&utm_content=healthcare-life-sciences-jobs-jobs) · [Check your resume](https://hirelab.ai/ats-resume-checker?utm_source=github&utm_medium=community&utm_campaign=public-job-repos&utm_content=healthcare-life-sciences-jobs-ats-checker)
 
-Snapshot: **2026-12-22T19:07:21.262Z**. Source scope: **workable**. 1 internship and 1276 full-time roles matched this field and the last 30 days of source publication dates. This is a snapshot, and listings can close afterward.
+Snapshot: **2026-12-22T19:07:21.262Z**. Source scope: **workable**. 1 internship and 1275 full-time roles matched this field and the last 30 days of source publication dates. This is a snapshot, and listings can close afterward.
 
 [All internships](lists/internships/README.md) · [All full-time roles](lists/full-time/README.md) · [CSV](jobs.csv) · [JSON](jobs.json) · [Method](METHOD.md)
 

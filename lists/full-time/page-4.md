@@ -6,7 +6,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| AdvisaCare | Home Health Registered Nurse Clinical Manager | Troy, MI, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/51062A6DAB>) |
 | Amazing Care Home Health Services | Physical Therapy Assistant &#40;PTA&#41; - Pediatric Home Health | Corpus Christi, TX, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/F3BC54BC57>) |
 | Amazing Care Home Health Services | Physical Therapy Assistant &#40;PTA&#41; - Pediatric Home Health | Portland, TX, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/41B6E0BE97>) |
 | Brunswick Cove Living Center, LLC | Wound Care Nurse | Winnabow, NC, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/0BEAECC964>) |
@@ -206,3 +205,4 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Select Ambition | Support Pharmacist - Galway City Centre &#40;€95k&#41; | Galway, County Galway, IE | onsite | 2026-12-03 | [Apply](<https://apply.workable.com/j/B96B73CC75>) |
 | Select Ambition | Pharmacy Technician - Carrick-on-Suir | Carrick-on-Suir, County Tipperary, IE | onsite | 2026-12-03 | [Apply](<https://apply.workable.com/j/6CD48D4893>) |
 | AllCare&#46;ai | Travel Psychiatric Mental Health Nurse Practitioner &#40;PMHNP-BC&#41; | Sacramento, CA, US | onsite | 2026-12-03 | [Apply](<https://apply.workable.com/j/3DEB21EF0E>) |
+| AllCare&#46;ai | Travel Psychiatric Mental Health Nurse Practitioner &#40;PMHNP-BC&#41; | Los Angeles, CA, US | onsite | 2026-12-03 | [Apply](<https://apply.workable.com/j/A74AFC9A8F>) |
